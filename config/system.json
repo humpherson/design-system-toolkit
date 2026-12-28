@@ -1,0 +1,1206 @@
+{
+  "schemaVersion": 1,
+  "system": "Skeleton",
+  "namespace": "ds",
+  "primitives": {
+    "color/neutral/0": {
+      "type": "color",
+      "value": "#FFFFFF",
+      "scopes": [
+        "ALL_SCOPES"
+      ]
+    },
+    "color/neutral/50": {
+      "type": "color",
+      "value": "#F8FAFC",
+      "scopes": [
+        "ALL_SCOPES"
+      ]
+    },
+    "color/neutral/100": {
+      "type": "color",
+      "value": "#F1F5F9",
+      "scopes": [
+        "ALL_SCOPES"
+      ]
+    },
+    "color/neutral/200": {
+      "type": "color",
+      "value": "#E2E8F0",
+      "scopes": [
+        "ALL_SCOPES"
+      ]
+    },
+    "color/neutral/300": {
+      "type": "color",
+      "value": "#CBD5E1",
+      "scopes": [
+        "ALL_SCOPES"
+      ]
+    },
+    "color/neutral/400": {
+      "type": "color",
+      "value": "#94A3B8",
+      "scopes": [
+        "ALL_SCOPES"
+      ]
+    },
+    "color/neutral/500": {
+      "type": "color",
+      "value": "#64748B",
+      "scopes": [
+        "ALL_SCOPES"
+      ]
+    },
+    "color/neutral/600": {
+      "type": "color",
+      "value": "#475569",
+      "scopes": [
+        "ALL_SCOPES"
+      ]
+    },
+    "color/neutral/700": {
+      "type": "color",
+      "value": "#334155",
+      "scopes": [
+        "ALL_SCOPES"
+      ]
+    },
+    "color/neutral/800": {
+      "type": "color",
+      "value": "#1E293B",
+      "scopes": [
+        "ALL_SCOPES"
+      ]
+    },
+    "color/neutral/900": {
+      "type": "color",
+      "value": "#0F172A",
+      "scopes": [
+        "ALL_SCOPES"
+      ]
+    },
+    "color/neutral/950": {
+      "type": "color",
+      "value": "#020617",
+      "scopes": [
+        "ALL_SCOPES"
+      ]
+    },
+    "color/brand/50": {
+      "type": "color",
+      "value": "#EFF6FF",
+      "scopes": [
+        "ALL_SCOPES"
+      ]
+    },
+    "color/brand/100": {
+      "type": "color",
+      "value": "#DBEAFE",
+      "scopes": [
+        "ALL_SCOPES"
+      ]
+    },
+    "color/brand/200": {
+      "type": "color",
+      "value": "#BFDBFE",
+      "scopes": [
+        "ALL_SCOPES"
+      ]
+    },
+    "color/brand/300": {
+      "type": "color",
+      "value": "#93C5FD",
+      "scopes": [
+        "ALL_SCOPES"
+      ]
+    },
+    "color/brand/400": {
+      "type": "color",
+      "value": "#60A5FA",
+      "scopes": [
+        "ALL_SCOPES"
+      ]
+    },
+    "color/brand/500": {
+      "type": "color",
+      "value": "#3B82F6",
+      "scopes": [
+        "ALL_SCOPES"
+      ]
+    },
+    "color/brand/600": {
+      "type": "color",
+      "value": "#2563EB",
+      "scopes": [
+        "ALL_SCOPES"
+      ]
+    },
+    "color/brand/700": {
+      "type": "color",
+      "value": "#1D4ED8",
+      "scopes": [
+        "ALL_SCOPES"
+      ]
+    },
+    "color/brand/800": {
+      "type": "color",
+      "value": "#1E40AF",
+      "scopes": [
+        "ALL_SCOPES"
+      ]
+    },
+    "color/brand/900": {
+      "type": "color",
+      "value": "#1E3A8A",
+      "scopes": [
+        "ALL_SCOPES"
+      ]
+    },
+    "color/brand/950": {
+      "type": "color",
+      "value": "#172554",
+      "scopes": [
+        "ALL_SCOPES"
+      ]
+    },
+    "color/success/50": {
+      "type": "color",
+      "value": "#F0FDF4",
+      "scopes": [
+        "ALL_SCOPES"
+      ]
+    },
+    "color/success/200": {
+      "type": "color",
+      "value": "#BBF7D0",
+      "scopes": [
+        "ALL_SCOPES"
+      ]
+    },
+    "color/success/700": {
+      "type": "color",
+      "value": "#15803D",
+      "scopes": [
+        "ALL_SCOPES"
+      ]
+    },
+    "color/success/900": {
+      "type": "color",
+      "value": "#14532D",
+      "scopes": [
+        "ALL_SCOPES"
+      ]
+    },
+    "color/warning/50": {
+      "type": "color",
+      "value": "#FFFBEB",
+      "scopes": [
+        "ALL_SCOPES"
+      ]
+    },
+    "color/warning/200": {
+      "type": "color",
+      "value": "#FDE68A",
+      "scopes": [
+        "ALL_SCOPES"
+      ]
+    },
+    "color/warning/700": {
+      "type": "color",
+      "value": "#92400E",
+      "scopes": [
+        "ALL_SCOPES"
+      ]
+    },
+    "color/warning/900": {
+      "type": "color",
+      "value": "#78350F",
+      "scopes": [
+        "ALL_SCOPES"
+      ]
+    },
+    "color/danger/50": {
+      "type": "color",
+      "value": "#FEF2F2",
+      "scopes": [
+        "ALL_SCOPES"
+      ]
+    },
+    "color/danger/200": {
+      "type": "color",
+      "value": "#FECACA",
+      "scopes": [
+        "ALL_SCOPES"
+      ]
+    },
+    "color/danger/700": {
+      "type": "color",
+      "value": "#B91C1C",
+      "scopes": [
+        "ALL_SCOPES"
+      ]
+    },
+    "color/danger/900": {
+      "type": "color",
+      "value": "#7F1D1D",
+      "scopes": [
+        "ALL_SCOPES"
+      ]
+    },
+    "space/0": {
+      "type": "number",
+      "value": 0,
+      "scopes": [
+        "GAP"
+      ]
+    },
+    "space/4": {
+      "type": "number",
+      "value": 4,
+      "scopes": [
+        "GAP"
+      ]
+    },
+    "space/8": {
+      "type": "number",
+      "value": 8,
+      "scopes": [
+        "GAP"
+      ]
+    },
+    "space/12": {
+      "type": "number",
+      "value": 12,
+      "scopes": [
+        "GAP"
+      ]
+    },
+    "space/16": {
+      "type": "number",
+      "value": 16,
+      "scopes": [
+        "GAP"
+      ]
+    },
+    "space/20": {
+      "type": "number",
+      "value": 20,
+      "scopes": [
+        "GAP"
+      ]
+    },
+    "space/24": {
+      "type": "number",
+      "value": 24,
+      "scopes": [
+        "GAP"
+      ]
+    },
+    "space/32": {
+      "type": "number",
+      "value": 32,
+      "scopes": [
+        "GAP"
+      ]
+    },
+    "space/40": {
+      "type": "number",
+      "value": 40,
+      "scopes": [
+        "GAP"
+      ]
+    },
+    "space/48": {
+      "type": "number",
+      "value": 48,
+      "scopes": [
+        "GAP"
+      ]
+    },
+    "space/64": {
+      "type": "number",
+      "value": 64,
+      "scopes": [
+        "GAP"
+      ]
+    },
+    "space/80": {
+      "type": "number",
+      "value": 80,
+      "scopes": [
+        "GAP"
+      ]
+    },
+    "space/96": {
+      "type": "number",
+      "value": 96,
+      "scopes": [
+        "GAP"
+      ]
+    },
+    "radius/0": {
+      "type": "number",
+      "value": 0,
+      "scopes": [
+        "CORNER_RADIUS"
+      ]
+    },
+    "radius/4": {
+      "type": "number",
+      "value": 4,
+      "scopes": [
+        "CORNER_RADIUS"
+      ]
+    },
+    "radius/8": {
+      "type": "number",
+      "value": 8,
+      "scopes": [
+        "CORNER_RADIUS"
+      ]
+    },
+    "radius/12": {
+      "type": "number",
+      "value": 12,
+      "scopes": [
+        "CORNER_RADIUS"
+      ]
+    },
+    "radius/16": {
+      "type": "number",
+      "value": 16,
+      "scopes": [
+        "CORNER_RADIUS"
+      ]
+    },
+    "radius/999": {
+      "type": "number",
+      "value": 999,
+      "scopes": [
+        "CORNER_RADIUS"
+      ]
+    },
+    "stroke/1": {
+      "type": "number",
+      "value": 1,
+      "scopes": [
+        "STROKE_FLOAT"
+      ]
+    },
+    "stroke/2": {
+      "type": "number",
+      "value": 2,
+      "scopes": [
+        "STROKE_FLOAT"
+      ]
+    }
+  },
+  "semantic": {
+    "surface/canvas": {
+      "type": "color",
+      "modes": {
+        "Light": "Primitives/color/neutral/50",
+        "Dark": "Primitives/color/neutral/950"
+      },
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ]
+    },
+    "surface/default": {
+      "type": "color",
+      "modes": {
+        "Light": "Primitives/color/neutral/0",
+        "Dark": "Primitives/color/neutral/900"
+      },
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ]
+    },
+    "surface/subtle": {
+      "type": "color",
+      "modes": {
+        "Light": "Primitives/color/neutral/100",
+        "Dark": "Primitives/color/neutral/800"
+      },
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ]
+    },
+    "action/primary": {
+      "type": "color",
+      "modes": {
+        "Light": "Primitives/color/brand/700",
+        "Dark": "Primitives/color/brand/300"
+      },
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ]
+    },
+    "action/hover": {
+      "type": "color",
+      "modes": {
+        "Light": "Primitives/color/brand/800",
+        "Dark": "Primitives/color/brand/200"
+      },
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ]
+    },
+    "action/pressed": {
+      "type": "color",
+      "modes": {
+        "Light": "Primitives/color/brand/900",
+        "Dark": "Primitives/color/brand/400"
+      },
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ]
+    },
+    "action/disabled": {
+      "type": "color",
+      "modes": {
+        "Light": "Primitives/color/neutral/200",
+        "Dark": "Primitives/color/neutral/700"
+      },
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ]
+    },
+    "status/success": {
+      "type": "color",
+      "modes": {
+        "Light": "Primitives/color/success/50",
+        "Dark": "Primitives/color/success/900"
+      },
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ]
+    },
+    "status/warning": {
+      "type": "color",
+      "modes": {
+        "Light": "Primitives/color/warning/50",
+        "Dark": "Primitives/color/warning/900"
+      },
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ]
+    },
+    "status/error": {
+      "type": "color",
+      "modes": {
+        "Light": "Primitives/color/danger/50",
+        "Dark": "Primitives/color/danger/900"
+      },
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ]
+    },
+    "text/default": {
+      "type": "color",
+      "modes": {
+        "Light": "Primitives/color/neutral/900",
+        "Dark": "Primitives/color/neutral/50"
+      },
+      "scopes": [
+        "TEXT_FILL"
+      ]
+    },
+    "text/subtle": {
+      "type": "color",
+      "modes": {
+        "Light": "Primitives/color/neutral/600",
+        "Dark": "Primitives/color/neutral/300"
+      },
+      "scopes": [
+        "TEXT_FILL"
+      ]
+    },
+    "text/on-primary": {
+      "type": "color",
+      "modes": {
+        "Light": "Primitives/color/neutral/0",
+        "Dark": "Primitives/color/neutral/950"
+      },
+      "scopes": [
+        "TEXT_FILL"
+      ]
+    },
+    "text/link": {
+      "type": "color",
+      "modes": {
+        "Light": "Primitives/color/brand/700",
+        "Dark": "Primitives/color/brand/300"
+      },
+      "scopes": [
+        "TEXT_FILL"
+      ]
+    },
+    "text/disabled": {
+      "type": "color",
+      "modes": {
+        "Light": "Primitives/color/neutral/600",
+        "Dark": "Primitives/color/neutral/300"
+      },
+      "scopes": [
+        "TEXT_FILL"
+      ]
+    },
+    "text/success": {
+      "type": "color",
+      "modes": {
+        "Light": "Primitives/color/success/700",
+        "Dark": "Primitives/color/success/200"
+      },
+      "scopes": [
+        "TEXT_FILL"
+      ]
+    },
+    "text/warning": {
+      "type": "color",
+      "modes": {
+        "Light": "Primitives/color/warning/700",
+        "Dark": "Primitives/color/warning/200"
+      },
+      "scopes": [
+        "TEXT_FILL"
+      ]
+    },
+    "text/error": {
+      "type": "color",
+      "modes": {
+        "Light": "Primitives/color/danger/700",
+        "Dark": "Primitives/color/danger/200"
+      },
+      "scopes": [
+        "TEXT_FILL"
+      ]
+    },
+    "border/default": {
+      "type": "color",
+      "modes": {
+        "Light": "Primitives/color/neutral/500",
+        "Dark": "Primitives/color/neutral/400"
+      },
+      "scopes": [
+        "STROKE_COLOR"
+      ]
+    },
+    "border/focus": {
+      "type": "color",
+      "modes": {
+        "Light": "Primitives/color/brand/700",
+        "Dark": "Primitives/color/brand/300"
+      },
+      "scopes": [
+        "STROKE_COLOR"
+      ]
+    },
+    "border/error": {
+      "type": "color",
+      "modes": {
+        "Light": "Primitives/color/danger/700",
+        "Dark": "Primitives/color/danger/200"
+      },
+      "scopes": [
+        "STROKE_COLOR"
+      ]
+    }
+  },
+  "typography": {
+    "display": {
+      "family": "Inter",
+      "style": "Bold",
+      "size": 40,
+      "lineHeight": 48,
+      "letterSpacing": 0
+    },
+    "heading/1": {
+      "family": "Inter",
+      "style": "Bold",
+      "size": 32,
+      "lineHeight": 40,
+      "letterSpacing": 0
+    },
+    "heading/2": {
+      "family": "Inter",
+      "style": "Bold",
+      "size": 24,
+      "lineHeight": 32,
+      "letterSpacing": 0
+    },
+    "heading/3": {
+      "family": "Inter",
+      "style": "Medium",
+      "size": 20,
+      "lineHeight": 28,
+      "letterSpacing": 0
+    },
+    "body/large": {
+      "family": "Inter",
+      "style": "Regular",
+      "size": 18,
+      "lineHeight": 28,
+      "letterSpacing": 0
+    },
+    "body/default": {
+      "family": "Inter",
+      "style": "Regular",
+      "size": 16,
+      "lineHeight": 24,
+      "letterSpacing": 0
+    },
+    "body/small": {
+      "family": "Inter",
+      "style": "Regular",
+      "size": 14,
+      "lineHeight": 20,
+      "letterSpacing": 0
+    },
+    "label/default": {
+      "family": "Inter",
+      "style": "Medium",
+      "size": 14,
+      "lineHeight": 20,
+      "letterSpacing": 0
+    },
+    "caption": {
+      "family": "Inter",
+      "style": "Regular",
+      "size": 12,
+      "lineHeight": 16,
+      "letterSpacing": 0
+    }
+  },
+  "elevation": {
+    "low": {
+      "x": 0,
+      "y": 2,
+      "blur": 8,
+      "spread": 0,
+      "opacity": 0.12
+    },
+    "high": {
+      "x": 0,
+      "y": 8,
+      "blur": 24,
+      "spread": 0,
+      "opacity": 0.18
+    }
+  },
+  "grid": {
+    "Desktop": {
+      "count": 12,
+      "gutter": 24,
+      "margin": 64
+    },
+    "Tablet": {
+      "count": 8,
+      "gutter": 20,
+      "margin": 32
+    },
+    "Mobile": {
+      "count": 4,
+      "gutter": 16,
+      "margin": 16
+    }
+  },
+  "components": [
+    {
+      "id": "button",
+      "name": "Button",
+      "page": "Controls",
+      "kind": "button",
+      "label": "Button",
+      "variants": [
+        "Primary",
+        "Secondary",
+        "Tertiary"
+      ],
+      "states": [
+        "Default",
+        "Hover",
+        "Pressed",
+        "Focus",
+        "Disabled"
+      ],
+      "sizes": [
+        "Small",
+        "Medium",
+        "Large"
+      ],
+      "description": "Button: starter component. Review interaction, accessibility and usage before publishing."
+    },
+    {
+      "id": "input",
+      "name": "Input",
+      "page": "Controls",
+      "kind": "input",
+      "label": "Text input",
+      "variants": [
+        "Default"
+      ],
+      "states": [
+        "Default",
+        "Focus",
+        "Error",
+        "Disabled"
+      ],
+      "sizes": [
+        "Medium"
+      ],
+      "description": "Input: starter component. Review interaction, accessibility and usage before publishing."
+    },
+    {
+      "id": "textarea",
+      "name": "Textarea",
+      "page": "Controls",
+      "kind": "textarea",
+      "label": "Text area",
+      "variants": [
+        "Default"
+      ],
+      "states": [
+        "Default",
+        "Focus",
+        "Error",
+        "Disabled"
+      ],
+      "sizes": [
+        "Medium"
+      ],
+      "description": "Textarea: starter component. Review interaction, accessibility and usage before publishing."
+    },
+    {
+      "id": "checkbox",
+      "name": "Checkbox",
+      "page": "Controls",
+      "kind": "checkbox",
+      "label": "Option",
+      "variants": [
+        "Unchecked",
+        "Checked"
+      ],
+      "states": [
+        "Default",
+        "Focus",
+        "Disabled"
+      ],
+      "sizes": [
+        "Medium"
+      ],
+      "description": "Checkbox: starter component. Review interaction, accessibility and usage before publishing."
+    },
+    {
+      "id": "radio",
+      "name": "Radio",
+      "page": "Controls",
+      "kind": "radio",
+      "label": "Option",
+      "variants": [
+        "Unchecked",
+        "Checked"
+      ],
+      "states": [
+        "Default",
+        "Focus",
+        "Disabled"
+      ],
+      "sizes": [
+        "Medium"
+      ],
+      "description": "Radio: starter component. Review interaction, accessibility and usage before publishing."
+    },
+    {
+      "id": "switch",
+      "name": "Switch",
+      "page": "Controls",
+      "kind": "switch",
+      "label": "Setting",
+      "variants": [
+        "Off",
+        "On"
+      ],
+      "states": [
+        "Default",
+        "Focus",
+        "Disabled"
+      ],
+      "sizes": [
+        "Medium"
+      ],
+      "description": "Switch: starter component. Review interaction, accessibility and usage before publishing."
+    },
+    {
+      "id": "link",
+      "name": "Link",
+      "page": "Controls",
+      "kind": "link",
+      "label": "Learn more",
+      "variants": [
+        "Default"
+      ],
+      "states": [
+        "Default",
+        "Hover",
+        "Focus"
+      ],
+      "sizes": [
+        "Medium"
+      ],
+      "description": "Link: starter component. Review interaction, accessibility and usage before publishing."
+    },
+    {
+      "id": "badge",
+      "name": "Badge",
+      "page": "Controls",
+      "kind": "badge",
+      "label": "Badge",
+      "variants": [
+        "Neutral",
+        "Success",
+        "Warning",
+        "Error"
+      ],
+      "states": [
+        "Default"
+      ],
+      "sizes": [
+        "Small"
+      ],
+      "description": "Badge: starter component. Review interaction, accessibility and usage before publishing."
+    },
+    {
+      "id": "tag",
+      "name": "Tag",
+      "page": "Controls",
+      "kind": "badge",
+      "label": "Tag",
+      "variants": [
+        "Neutral"
+      ],
+      "states": [
+        "Default"
+      ],
+      "sizes": [
+        "Small"
+      ],
+      "description": "Tag: starter component. Review interaction, accessibility and usage before publishing."
+    },
+    {
+      "id": "avatar",
+      "name": "Avatar",
+      "page": "Controls",
+      "kind": "avatar",
+      "label": "JD",
+      "variants": [
+        "Default"
+      ],
+      "states": [
+        "Default"
+      ],
+      "sizes": [
+        "Small",
+        "Medium",
+        "Large"
+      ],
+      "description": "Avatar: starter component. Review interaction, accessibility and usage before publishing."
+    },
+    {
+      "id": "loader",
+      "name": "Loader",
+      "page": "Controls",
+      "kind": "loader",
+      "label": "Loading\u2026",
+      "variants": [
+        "Default"
+      ],
+      "states": [
+        "Default"
+      ],
+      "sizes": [
+        "Medium"
+      ],
+      "description": "Loader: starter component. Review interaction, accessibility and usage before publishing."
+    },
+    {
+      "id": "progress",
+      "name": "Progress",
+      "page": "Controls",
+      "kind": "progress",
+      "label": "Progress",
+      "variants": [
+        "Default"
+      ],
+      "states": [
+        "Default"
+      ],
+      "sizes": [
+        "Medium"
+      ],
+      "description": "Progress: starter component. Review interaction, accessibility and usage before publishing."
+    },
+    {
+      "id": "icon",
+      "name": "Icon",
+      "page": "Assets",
+      "kind": "icon",
+      "label": "Icon",
+      "variants": [
+        "Plus",
+        "Check",
+        "Close",
+        "Chevron"
+      ],
+      "states": [
+        "Default"
+      ],
+      "sizes": [
+        "Small",
+        "Medium",
+        "Large"
+      ],
+      "description": "Icon: starter component. Review interaction, accessibility and usage before publishing."
+    },
+    {
+      "id": "media",
+      "name": "Media",
+      "page": "Assets",
+      "kind": "media",
+      "label": "Image placeholder",
+      "variants": [
+        "Default"
+      ],
+      "states": [
+        "Default"
+      ],
+      "sizes": [
+        "Medium"
+      ],
+      "description": "Media: starter component. Review interaction, accessibility and usage before publishing."
+    },
+    {
+      "id": "card",
+      "name": "Card",
+      "page": "Composites",
+      "kind": "card",
+      "label": "Card title",
+      "variants": [
+        "Default"
+      ],
+      "states": [
+        "Default"
+      ],
+      "sizes": [
+        "Medium"
+      ],
+      "description": "Card: starter component. Review interaction, accessibility and usage before publishing."
+    },
+    {
+      "id": "menu",
+      "name": "Menu",
+      "page": "Composites",
+      "kind": "menu",
+      "label": "Menu item",
+      "variants": [
+        "Default"
+      ],
+      "states": [
+        "Default"
+      ],
+      "sizes": [
+        "Medium"
+      ],
+      "description": "Menu: starter component. Review interaction, accessibility and usage before publishing."
+    },
+    {
+      "id": "modal",
+      "name": "Modal",
+      "page": "Composites",
+      "kind": "modal",
+      "label": "Dialog title",
+      "variants": [
+        "Default"
+      ],
+      "states": [
+        "Default"
+      ],
+      "sizes": [
+        "Medium"
+      ],
+      "description": "Modal: starter component. Review interaction, accessibility and usage before publishing."
+    },
+    {
+      "id": "alert",
+      "name": "Alert",
+      "page": "Composites",
+      "kind": "alert",
+      "label": "Notice",
+      "variants": [
+        "Neutral",
+        "Success",
+        "Warning",
+        "Error"
+      ],
+      "states": [
+        "Default"
+      ],
+      "sizes": [
+        "Medium"
+      ],
+      "description": "Alert: starter component. Review interaction, accessibility and usage before publishing."
+    },
+    {
+      "id": "snackbar",
+      "name": "Snackbar",
+      "page": "Composites",
+      "kind": "alert",
+      "label": "Message",
+      "variants": [
+        "Neutral",
+        "Success",
+        "Error"
+      ],
+      "states": [
+        "Default"
+      ],
+      "sizes": [
+        "Medium"
+      ],
+      "description": "Snackbar: starter component. Review interaction, accessibility and usage before publishing."
+    },
+    {
+      "id": "breadcrumb",
+      "name": "Breadcrumb",
+      "page": "Composites",
+      "kind": "breadcrumb",
+      "label": "Home / Section / Page",
+      "variants": [
+        "Default"
+      ],
+      "states": [
+        "Default"
+      ],
+      "sizes": [
+        "Medium"
+      ],
+      "description": "Breadcrumb: starter component. Review interaction, accessibility and usage before publishing."
+    },
+    {
+      "id": "tabs",
+      "name": "Tabs",
+      "page": "Composites",
+      "kind": "tabs",
+      "label": "Overview",
+      "variants": [
+        "Default"
+      ],
+      "states": [
+        "Default"
+      ],
+      "sizes": [
+        "Medium"
+      ],
+      "description": "Tabs: starter component. Review interaction, accessibility and usage before publishing."
+    },
+    {
+      "id": "navigation",
+      "name": "Navigation",
+      "page": "Composites",
+      "kind": "navigation",
+      "label": "Product",
+      "variants": [
+        "Default"
+      ],
+      "states": [
+        "Default"
+      ],
+      "sizes": [
+        "Medium"
+      ],
+      "description": "Navigation: starter component. Review interaction, accessibility and usage before publishing."
+    },
+    {
+      "id": "table",
+      "name": "Table",
+      "page": "Composites",
+      "kind": "table",
+      "label": "Data table",
+      "variants": [
+        "Default"
+      ],
+      "states": [
+        "Default"
+      ],
+      "sizes": [
+        "Medium"
+      ],
+      "description": "Table: starter component. Review interaction, accessibility and usage before publishing."
+    }
+  ],
+  "patterns": [
+    {
+      "id": "form",
+      "name": "Form layout",
+      "components": [
+        "input",
+        "textarea",
+        "checkbox",
+        "button"
+      ]
+    },
+    {
+      "id": "page-header",
+      "name": "Page header",
+      "components": [
+        "breadcrumb",
+        "button"
+      ]
+    },
+    {
+      "id": "empty",
+      "name": "Empty state",
+      "components": [
+        "media",
+        "button"
+      ]
+    },
+    {
+      "id": "loading",
+      "name": "Loading state",
+      "components": [
+        "loader",
+        "progress"
+      ]
+    },
+    {
+      "id": "dashboard",
+      "name": "Example dashboard",
+      "components": [
+        "navigation",
+        "tabs",
+        "card",
+        "table"
+      ]
+    }
+  ],
+  "guidelines": [
+    "Use semantic tokens instead of raw colors.",
+    "Use 4px increments and native auto layout.",
+    "Provide visible focus indicators and meaningful accessible names.",
+    "Do not rely on color alone for status.",
+    "Verify keyboard interaction, errors, contrast and screen reader behavior in production.",
+    "Keep stable component IDs; review drift before applying changes."
+  ]
+}

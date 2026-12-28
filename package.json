@@ -1,0 +1,9 @@
+{
+  "name": "figma-design-system-toolkit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "scripts": {"ds":"node src/cli.mjs","test":"node --test"},
+  "dependencies":{"@modelcontextprotocol/sdk":"^1.25.0"}
+}

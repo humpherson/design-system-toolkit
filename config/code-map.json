@@ -1,0 +1,5 @@
+{
+  "schemaVersion": 1,
+  "components": {},
+  "notes": "Key by stable component id. Store candidate source path, export name, property mapping, evidence and review status. Only approved mappings should be published to Code Connect."
+}
